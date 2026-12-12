@@ -40,11 +40,6 @@ For example, instead of writing a SQL query manually, you can simply ask:
 
 Qumly generates and executes the query, then presents the results in a clear, human-readable format.
 
-
-<p align="center">
-  <img src="assets/landing_page.png" alt="Qumly" width="100%">
-</p>
-
 ## _Core Capabilities_
 - Natural Language to SQL
 - Voice-Based Queries
@@ -74,7 +69,7 @@ Qumly generates and executes the query, then presents the results in a clear, hu
 
 
 <p align="center">
-  <img src="assets/architecture.png" alt="Qumly Architecture" width="80%" height="500">
+  <img src="assets/architecture.png" alt="Qumly Architecture" width="100%" height="500">
 </p>
 
 
